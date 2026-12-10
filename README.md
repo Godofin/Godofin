@@ -53,7 +53,7 @@ Sou Cientista de Dados Pleno na **Programmers - Beyond IT**, atuando no **Zé De
       <a href="https://learn.microsoft.com/api/credentials/share/pt-br/GuilhermeHenriqueLavezzo-1293/B3299AC396F08122?sharingId=1BCE3E6684C33F3B"><img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg" alt="Azure AI Fundamentals" width="100px"></a><br><sub>Azure AI Fundamentals</sub>
     </td>
     <td align="center">
-      <a href="https://learn.microsoft.com/api/credentials/share/pt-br/GuilhermeHenriqueLavezzo-1293/D38A6DDA4AF964CA?sharingId=1BCE3E6684C33F3B"><img src="https://learn.microsoft.com/pt-br/media/learn/certification/badges/microsoft-certified-associate-badge.svg" alt="Azure AI Engineer Associate" width="100px"></a><br><sub>Azure AI Engineer Associate</sub>
+      <a href="https://learn.microsoft.com/api/credentials/share/pt-br/GuilhermeHenriqueLavezzo-1293/D38A6DDA4AF964CA?sharingId=1BCE3E6684C33F3B"><img src="https://learn.microsoft.com/pt-br/media/learn/certification/badges/microsoft-certified-associate-badge.svg" alt="Azure AI Engineer Associate" width="100px"></a><br><sub>Fabric Analytics Engineer Associate</sub>
     </td>
     <td align="center">
       <a href="https://learn.microsoft.com/pt-br/users/guilhermehenriquelavezzo-1293/credentials/certification/fabric-analytics-engineer-associate?tab=credentials-tab"><img src="https://learn.microsoft.com/pt-br/media/learn/certification/badges/microsoft-certified-associate-badge.svg" alt="Azure AI Engineer Associate" width="100px"></a><br><sub>Azure AI Engineer Associate</sub>
