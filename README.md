@@ -56,6 +56,9 @@ Sou Cientista de Dados Pleno na **Programmers - Beyond IT**, atuando no **Zé De
       <a href="https://learn.microsoft.com/api/credentials/share/pt-br/GuilhermeHenriqueLavezzo-1293/D38A6DDA4AF964CA?sharingId=1BCE3E6684C33F3B"><img src="https://learn.microsoft.com/pt-br/media/learn/certification/badges/microsoft-certified-associate-badge.svg" alt="Azure AI Engineer Associate" width="100px"></a><br><sub>Azure AI Engineer Associate</sub>
     </td>
     <td align="center">
+      <a href="https://learn.microsoft.com/pt-br/users/guilhermehenriquelavezzo-1293/credentials/certification/fabric-analytics-engineer-associate?tab=credentials-tab"><img src="https://learn.microsoft.com/pt-br/media/learn/certification/badges/microsoft-certified-associate-badge.svg" alt="Azure AI Engineer Associate" width="100px"></a><br><sub>Azure AI Engineer Associate</sub>
+    </td>
+    <td align="center">
       <a href="https://credentials.databricks.com/59e463fc-a95f-4bd2-82f7-61ff6663ae23#gs.djxeu2t"><img src="https://templates.images.credential.net/16859822715825555912981627624259.png" alt="Databricks Generative AI Fundamentals" width="100px"></a><br><sub>Databricks GenAI Fundamentals</sub>
     </td>
   </tr>
